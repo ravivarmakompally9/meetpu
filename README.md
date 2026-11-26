@@ -1,5 +1,8 @@
 # Meetpu · Flood response web app (prototype)
 
+**Live:** https://meetpu.vercel.app (laptop: control room · phone: resident page, or add `#sos` to the link)
+
+
 A working control-room web app for city flood response. It shows every household, every SOS case and every rescue team on one live map, merges duplicate requests, ranks them by vulnerability and keeps each zone open until everyone is accounted for.
 
 The prototype replays a past flood (Chennai tonight on the Michaung 2023 pattern, Chennai 2015, Kerala 2018, Mumbai 2005). Places, roads and past-flood facts are real; people, messages and counts are simulated.
